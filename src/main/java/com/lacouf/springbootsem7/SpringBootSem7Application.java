@@ -1,5 +1,6 @@
 package com.lacouf.springbootsem7;
 
+import com.lacouf.springbootsem7.modele.Cours;
 import com.lacouf.springbootsem7.modele.Prof;
 import com.lacouf.springbootsem7.service.DemoService;
 import com.lacouf.springbootsem7.utils.TcpServer;
@@ -39,6 +40,8 @@ public class SpringBootSem7Application implements CommandLineRunner {
 
         final Prof prof = demoService.saveProf("Zak", "Zak", "zak@zak.com",
                 25, LocalDate.of(1984, 12, 12), true);
+
+        demoService.saveCours(new Cours("Math", prof, 10, 5));
 
         System.out.println(prof);
     }

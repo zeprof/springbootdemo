@@ -10,7 +10,7 @@ import lombok.*;
 public class Cours {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private String nomCours;
     private int heures;
     private int credit;
@@ -21,10 +21,10 @@ public class Cours {
     @ToString.Exclude
     private Prof prof;
 
-    public Cours(String nomCours, int heures, int credit) {
+    public Cours(String nomCours, Prof prof, int heures, int credit) {
         this.nomCours = nomCours;
         this.heures = heures;
         this.credit = credit;
+        this.prof = prof;
     }
-
 }

@@ -31,8 +31,8 @@ public class DemoService {
         this.compteRepository = compteRepository;
     }
 
-    public Cours saveCours(String nomCours, int heures, int credits) {
-        return coursRepository.save(new Cours(nomCours, heures, credits));
+    public Cours saveCours(String nomCours, Prof prof, int heures, int credits) {
+        return coursRepository.save(new Cours(nomCours, prof, heures, credits));
     }
 
     public Cours saveCours(Cours cours) {

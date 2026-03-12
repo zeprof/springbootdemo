@@ -1,0 +1,26 @@
+{
+  "properties": [
+    {
+      "name": "app.cours.repository.type",
+      "type": "java.lang.String",
+      "description": "Selects the CoursRepository implementation to use.",
+      "defaultValue": "spring-data"
+    }
+  ],
+  "hints": [
+    {
+      "name": "app.cours.repository.type",
+      "values": [
+        {
+          "value": "spring-data",
+          "description": "Spring Data JPA adapter (CoursRepositorySpringDataAdapter)"
+        },
+        {
+          "value": "entity-manager",
+          "description": "Pure JPA EntityManager implementation (CoursRepositoryJpa)"
+        }
+      ]
+    }
+  ]
+}
+

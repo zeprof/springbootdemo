@@ -15,7 +15,7 @@ import lombok.*;
 public class Compte {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private String nom;
     private int balance;
 
