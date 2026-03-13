@@ -30,6 +30,7 @@ public class SpringBootSem7Application implements CommandLineRunner {
     }
 
 
+    // Presentation
     @Override
     public void run(String... args) throws Exception {
         String dbUrl = dataSourceProperties.getUrl();
@@ -42,6 +43,9 @@ public class SpringBootSem7Application implements CommandLineRunner {
                 25, LocalDate.of(1984, 12, 12), true);
 
         demoService.saveCours(new Cours("Math", prof, 10, 5));
+
+        IO.println(demoService.findAllProfs());
+
 
         System.out.println(prof);
     }

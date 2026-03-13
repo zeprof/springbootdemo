@@ -20,12 +20,13 @@ public class CoursRepositoryJpa implements CoursRepository {
     @Override
     @Transactional
     public Cours save(Cours cours) {
-        Object id = entityManager.getEntityManagerFactory().getPersistenceUnitUtil().getIdentifier(cours);
-        if (id == null) {
+
+        if (cours.getId() == null) {
             entityManager.persist(cours);
             return cours;
         }
-        return entityManager.merge(cours);
+        Cours coursReturn = entityManager.merge(cours);
+        return coursReturn;
     }
 
     @Override

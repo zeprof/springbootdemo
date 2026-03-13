@@ -18,9 +18,5 @@ public class Compte {
     private Long id;
     private String nom;
     private int balance;
-
-    public Compte(String nom, int balance) {
-        this.nom = nom;
-        this.balance = balance;
-    }
+    
 }

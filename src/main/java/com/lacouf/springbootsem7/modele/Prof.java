@@ -1,5 +1,6 @@
 package com.lacouf.springbootsem7.modele;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -24,6 +25,8 @@ public class Prof {
     private boolean active;
 
     @OneToMany(mappedBy = "prof")
+    @ToString.Exclude
+    @JsonIgnore
     List<Cours> cours = new ArrayList<>();
 
     public Prof(String firstName,

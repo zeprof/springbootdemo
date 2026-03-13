@@ -15,10 +15,10 @@ import java.util.List;
 @Service
 public class DemoService {
 
-    private CoursRepository coursRepository;
-    private ProfRepository profRepository;
-    private EtudiantRepository etudiantRepository;
-    private CompteRepository compteRepository;
+    private final CoursRepository coursRepository;
+    private final ProfRepository profRepository;
+    private final EtudiantRepository etudiantRepository;
+    private final CompteRepository compteRepository;
 
     public DemoService(CoursRepository coursRepository,
                        ProfRepository profRepository,
